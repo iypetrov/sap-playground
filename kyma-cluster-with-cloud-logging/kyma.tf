@@ -9,9 +9,10 @@ locals {
       max = 4
     }
     modules = [
-      { name = "istio", channel = "regular" },
-      { name = "api-gateway", channel = "regular" },
-      { name = "btp-operator", channel = "regular" },
+      {
+        name    = "telemetry",
+        channel = "regular",
+      },
     ]
   }
 }
