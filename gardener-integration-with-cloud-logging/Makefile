@@ -12,7 +12,7 @@ fmt: ## Format the *.tf files.
 
 .PHONY: init
 init: ## Set up all the local data necessary to run Terraform.
-	@terraform init
+	@terraform init -upgrade
 
 .PHONY: validate
 validate: ## Run basic validation instead of expensive plan.
