@@ -46,6 +46,9 @@ build/
 !.vscode/extensions.json
 .history/*
 
+# Kubernetes
+.kube/
+
 # Terraform
 .terraform/
 .terraform.lock.hcl
