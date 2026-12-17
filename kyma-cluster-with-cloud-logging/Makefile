@@ -10,6 +10,10 @@ login: ## Log in to SAP BTP.
 fmt: ## Format the *.tf files.
 	@terraform fmt
 
+.PHONY: init
+init: ## Set up all the local data necessary to run Terraform.
+	@terraform init
+
 .PHONY: validate
 validate: ## Run basic validation instead of expensive plan.
 	@terraform validate
