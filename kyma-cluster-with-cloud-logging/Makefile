@@ -25,3 +25,7 @@ plan: ## Generate a Terraform plan.
 .PHONY: apply
 apply: ## Apply the Terraform plan.
 	@USE_BTPCLI_SESSION=true terraform apply -auto-approve tfplan
+
+.PHONY: destroy
+destroy: ## Destroy all Terraform resources.
+	@USE_BTPCLI_SESSION=true terraform destroy -auto-approve
