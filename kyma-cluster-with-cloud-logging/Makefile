@@ -29,3 +29,7 @@ apply: ## Apply the Terraform plan.
 .PHONY: destroy
 destroy: ## Destroy all Terraform resources.
 	@USE_BTPCLI_SESSION=true terraform destroy -auto-approve
+
+.PHONY: kubectl
+kubectl: ## kubectl wrapper that uses the Kyma cluster kubeconfig.
+	@kubectl --kubeconfig=.kube/config $(ARGS)
