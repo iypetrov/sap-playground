@@ -2,7 +2,7 @@ terraform {
   required_providers {
     btp = {
       source  = "SAP/btp"
-      version = "1.28.1"
+      version = "1.25.0"
     }
   }
 }
