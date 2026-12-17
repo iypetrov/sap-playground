@@ -1,0 +1,32 @@
+---
+apiVersion: telemetry.kyma-project.io/v1beta1
+kind: LogPipeline
+metadata:
+  name: sap-cloud-logging
+spec:
+  input:
+    runtime:
+      enabled: true
+    otlp:
+      enabled: true
+  output:
+    otlp:
+      endpoint:
+        valueFrom:
+          secretKeyRef:
+            name: sap-cloud-logging
+            namespace: sap-cloud-logging-integration
+            key: ingest-otlp-endpoint
+      tls:
+        cert:
+          valueFrom:
+            secretKeyRef:
+              name: sap-cloud-logging
+              namespace: sap-cloud-logging-integration
+              key: ingest-otlp-cert
+        key:
+          valueFrom:
+            secretKeyRef:
+              name: sap-cloud-logging
+              namespace: sap-cloud-logging-integration
+              key: ingest-otlp-key
